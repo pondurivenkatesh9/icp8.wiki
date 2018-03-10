@@ -10,7 +10,7 @@ Sushmanth Makkena
 
 Class id : 18
 
-wiki link: https://github.com/sushmanthmakkena/icP-8/wiki/icP-8
+wiki link: https://github.com/sushmanthmakkena/icP-8/wiki
 
 ***
 
